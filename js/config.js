@@ -146,8 +146,19 @@ const SITE_CONFIG = {
       certificate: "https://drive.google.com/drive/folders/1rMkFNTQP_Srd9LKEInN-s-kUPuiuU9vk?usp=drive_link",
       website: "https://www.spirexfoundation.in/",
       github: "https://github.com/Ambikesh20/SpireX-Foundation-Internship"
-    },
-    
+    // },
+    // {
+    //   organization: "Xpertintern (in collaboration with Cyberous Pvt. Ltd.)",
+    //   domain: "Cyber Security",
+    //   duration: "4 Weeks (October 2026 – November 2026)",
+    //   mode: "Offline",
+    //   project: "Cyber Security",
+    //   description: "Successfully completed a 4-week offline Cyber Security internship during the 7th semester of B.Tech CSE (Networks), gaining hands-on exposure to core security concepts and tools through practical assignments and project work while maintaining 86% attendance and securing 90% in the overall assessment.",
+    //   certificate: "https://www.xpertintern.com/verify",
+    //   website: "https://www.xpertintern.com/",
+    //   github: "https://github.com/Ambikesh20"
+    // },
+
   ],
 
   certificates: [
