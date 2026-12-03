@@ -146,6 +146,9 @@ const SITE_CONFIG = {
       certificate: "https://drive.google.com/drive/folders/1rMkFNTQP_Srd9LKEInN-s-kUPuiuU9vk?usp=drive_link",
       website: "https://www.spirexfoundation.in/",
       github: "https://github.com/Ambikesh20/SpireX-Foundation-Internship"
+    },
+    // {
+    //   organization: "Xpertintern (in collaboration with Cyberous Pvt. Ltd.)",
     // },
     // {
     //   organization: "Xpertintern (in collaboration with Cyberous Pvt. Ltd.)",
